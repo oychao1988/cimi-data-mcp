@@ -1,0 +1,18 @@
+node_modules/
+.DS_Store
+.env
+*.log
+dist/
+
+# 测试文件
+test-*.js
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+.cache/

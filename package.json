@@ -1,0 +1,51 @@
+{
+  "name": "cimi-data-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for CimiData (次幂数据) WeChat public account analytics API - 微信公众号数据分析工具",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "cimi-data-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "inspector": "npx -y @modelcontextprotocol/inspector node index.js",
+    "test": "node test-all-apis.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wechat",
+    "weixin",
+    "analytics",
+    "cimidata",
+    "次幂数据",
+    "公众号",
+    "数据分析",
+    "微信公众号"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oychao1988/cimi-data-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oychao1988/cimi-data-mcp/issues"
+  },
+  "homepage": "https://github.com/oychao1988/cimi-data-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "package.json"
+  ]
+}
